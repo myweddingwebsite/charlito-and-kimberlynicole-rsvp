@@ -1,0 +1,16 @@
+{
+  "name": "charlito-kimberlynicole-wedding-rsvp",
+  "version": "1.0.0",
+  "description": "Wedding RSVP — Charlito & Kimberly Nicole (Vercel Functions + Neon Postgres)",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.0"
+  },
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  }
+}
